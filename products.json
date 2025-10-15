@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Double Beef",
+    "price": "$9.67",
+    "image": "Food Delivery Images/burger.png"
+  },
+  {
+    "id": 2,
+    "name": "Veggie Pizza",
+    "price": "$10.99",
+    "image": "Food Delivery Images/pizza.png"
+  },
+  {
+    "id": 3,
+    "name": "Fried Chicken",
+    "price": "$13.45",
+    "image": "Food Delivery Images/fried-chicken.png"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Roll",
+    "price": "$7.88",
+    "image": "Food Delivery Images/chicken-roll.png"
+  },
+  {
+    "id": 5,
+    "name": "Sub Sandwich",
+    "price": "$6.97",
+    "image": "Food Delivery Images/sandwich.png"
+  },
+  {
+    "id": 6,
+    "name": "Chicken Lasagna",
+    "price": "$16.75",
+    "image": "Food Delivery Images/lasagna.png"
+  },
+  {
+    "id": 7,
+    "name": "Itallian Spaghetti",
+    "price": "$7.65",
+    "image": "Food Delivery Images/spaghetti.png"
+  },
+  {
+    "id": 8,
+    "name": "Spring Roll",
+    "price": "$9.31",
+    "image": "Food Delivery Images/spring-roll.png"
+  },
+  {
+    "id": 9,
+    "name": "Chicken Burger",
+    "price": "$8.84",
+    "image": "Food Delivery Images/chichen burger.png"
+  },
+  {
+    "id": 10,
+    "name": "Itallian Pizza",
+    "price": "$12.55",
+    "image": "Food Delivery Images/Italian Pizza.png"
+  },
+  {
+    "id": 11,
+    "name": "Single Beef",
+    "price": "$6.12",
+    "image": "Food Delivery Images/singel beef burger.png"
+  },
+  {
+    "id": 12,
+    "name": "Cheese Lasagna",
+    "price": "$17.33",
+    "image": "Food Delivery Images/cheese Lasagna.png"
+  }
+]
